@@ -42,7 +42,7 @@ Voici comment tu vas pouvoir te connecter maintenant :
 
 ### Étape 4 : Ouvrir le site web et s'amuser !
 Ouvre ton navigateur internet (Chrome, Edge ou Firefox) et tape exactement ça dans la barre d'adresse tout en haut :
-👉 **http://localhost:8000**
+👉 **http://localhost:8080**
 
 *(Te voilà sur ton site ! Tu peux te connecter avec le compte Super Pilote de l'étape 3).*
 
